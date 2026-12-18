@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "charlock"
+version = "0.1.0"
+description = "Dialogue-preserving punctuation rhythm rewriting for Chinese narrative text"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+  "accelerate==1.12.0",
+  "huggingface-hub>=0.34,<1.0",
+  "peft==0.18.1",
+  "safetensors==0.7.0",
+  "torch>=2.8,<3",
+  "transformers==4.57.6",
+]
+
+[project.scripts]
+charlock = "charlock.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["charlock"]

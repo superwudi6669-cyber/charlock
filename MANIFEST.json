@@ -1,0 +1,20 @@
+{
+  "files": [
+    ".gitignore",
+    "LICENSE",
+    "MODEL_CARD.md",
+    "README.md",
+    "charlock/__init__.py",
+    "charlock/__main__.py",
+    "charlock/constraints.py",
+    "charlock/dialogue.py",
+    "charlock/inference.py",
+    "charlock/pipeline.py",
+    "charlock/prompt.py",
+    "examples/dialogue.txt",
+    "pyproject.toml",
+    "tests/test_dialogue.py",
+    "tests/test_inference.py"
+  ],
+  "source_only": true
+}
