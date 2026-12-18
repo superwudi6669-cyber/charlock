@@ -39,3 +39,7 @@ Audit   {"fallback": null, "character_order_exact": true, "dialogue_exact_match"
 ## 使用范围
 
 解码器优先按换行或句末切片，默认每片最多 650 个 Unicode 字符。适配器的训练序列上限为 1,536 tokens，包含提示词和目标文本。含有大量英文、罕见字符或特殊符号的输入建议按实际 token 数评估。项目用于标点精修，词汇、情节和事实核对由作者处理。模型配置与评估范围见 [模型卡](MODEL_CARD.md)。
+
+## 项目贡献者
+
+- [wenhpoe](https://github.com/wenhpoe)　CharLock 合同开发者
