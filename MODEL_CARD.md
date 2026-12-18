@@ -15,7 +15,7 @@ CharLock v2 适合对中文小说和短剧叙述做标点精修。引文保护�
 
 ## 推理设置
 
-基座固定到修订 `49e3418fbbbca6ecbdf9608b4d22e5a407081db4`，该修订标注 Apache-2.0。适配器使用 PEFT LoRA，秩为 16。推荐使用项目的推理入口，内置提示词模板、C1 约束和对白扫描。采样温度为 0.45，top-p 为 0.90，句号和逗号的静态偏置分别为 −1.2 和 −0.5。[Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base/tree/49e3418fbbbca6ecbdf9608b4d22e5a407081db4) · [GitHub 推理仓库（待替换）](https://github.com/YOUR-ORG/charlock-v2)
+基座固定到修订 `49e3418fbbbca6ecbdf9608b4d22e5a407081db4`，该修订标注 Apache-2.0。适配器使用 PEFT LoRA，秩为 16。推荐使用项目的推理入口，内置提示词模板、C1 约束和对白扫描。采样温度为 0.45，top-p 为 0.90，句号和逗号的静态偏置分别为 −1.2 和 −0.5。[Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base/tree/49e3418fbbbca6ecbdf9608b4d22e5a407081db4) · [GitHub 推理仓库（待替换）](https://github.com/superwudi6669-cyber/charlock)
 
 ## 数据来源与许可
 
